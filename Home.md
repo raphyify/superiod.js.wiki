@@ -58,7 +58,7 @@ Superiod.importScript( "./sample.js" )
 Execute a code block only when a script with `data-superiod-module` and the module name specified (e.g: `data-superiod-module="simple-demo"`) has loaded.
 
 ```js
-Superiod.afterScript( "simple-demo", () => { // get the state of the `simple-demo`
+Superiod.afterScriptLoad( "simple-demo", () => { // get the state of the `simple-demo`
   // execute
 } ).catch( err => console.log( "An error occured:", err ) );
 ```
