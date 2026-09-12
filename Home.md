@@ -1,4 +1,4 @@
-# What is Superiod
+# What is Superiod.js
 Superiod is a lightweight, composable UI library for vanilla JavaScript. It provides reusable widgets, style registration, dynamic script loading, event handling, and simple API utilities without requiring a framework.
 
 ## Features
