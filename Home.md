@@ -62,5 +62,3 @@ Superiod.afterScript( "simple-demo", () => { // get the state of the `simple-dem
   // execute
 } ).catch( err => console.log( "An error occured:", err ) );
 ```
-
-Superiod is designed for developers who want reusable UI building blocks while keeping the simplicity and flexibility of standard browser APIs.
