@@ -21,9 +21,18 @@ Superiod is a lightweight, composable UI library for vanilla JavaScript. It prov
 ```
 
 ```js
+// The style definition should come before the reference
+Superiod.define( "primary-button", {
+  base: {
+    backgroundColor: "teal",
+    color: "white",
+    padding: "0.75rem 1rem",
+  },
+} );
+
 const button = new ButtonWidget( {
   label: "Click me",
-  style: "button",
+  style: "primary-button", // Make sure that there is a style definition with the specified key
 } );
 
 button.on( "click", () => {
@@ -42,18 +51,6 @@ Superiod.importScript( "./sample.js" )
   } )
   .catch( ( error ) => {
     console.error( error );
-} );
-```
-
-## Styling
-
-```js
-Superiod.define( "primary-button", {
-  base: {
-    backgroundColor: "teal",
-    color: "white",
-    padding: "0.75rem 1rem",
-  },
 } );
 ```
 
