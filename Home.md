@@ -42,7 +42,7 @@ Superiod.importScript( "./sample.js" )
   } )
   .catch( ( error ) => {
     console.error( error );
-  } );
+} );
 ```
 
 ## Styling
